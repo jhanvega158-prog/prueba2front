@@ -1,0 +1,19 @@
+body{
+    background:#f5f5f5;
+}
+
+.card{
+    border-radius:15px;
+}
+
+.card-header{
+    font-weight:bold;
+}
+
+table{
+    text-align:center;
+}
+
+button{
+    margin:2px;
+}
